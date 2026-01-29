@@ -1,4 +1,10 @@
-* 8d9d38b 2026-01-28 | Add README (Rubric C1/C2) and finalize requirements.txt (HEAD -> main, origin/main, origin/HEAD) [Lincoln Emmett]
+*   4b04cc7 2026-01-28 | Merge remote changes from GitLab to sync history (HEAD -> main, origin/main, origin/HEAD) [Lincoln Emmett]
+|\  
+| * f2c9deb 2026-01-29 | Delete hort --pretty=format:&quot;-h -ad | -s-d [-an]&quot; --graph &gt; git_history.txt [Lincoln Emmett]
+* | cee6c98 2026-01-28 | Update README [Lincoln Emmett]
+|/  
+* 3b9959c 2026-01-28 | Final submission: Add git history, documentation, and finalized model artifacts [Lincoln Emmett]
+* 8d9d38b 2026-01-28 | Add README (Rubric C1/C2) and finalize requirements.txt [Lincoln Emmett]
 * b8eb22a 2026-01-28 | Finalize Model Training: Achieved R2=0.76 using Target Encoding and Hyperparameter Tuning. Validated against Rubric B4. [Lincoln Emmett]
 * 79589fb 2026-01-28 | Model training Run 1: R2=0.74, RMSE=0. Validated detailed dataset features. [Lincoln Emmett]
 * 1459c33 2026-01-28 | Complete Rubric B1: Implement data preprocessing, amenities parsing, and cleaning [Lincoln Emmett]
