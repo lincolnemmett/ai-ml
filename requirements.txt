@@ -1,6 +1,14 @@
+# WGU D683 Capstone Task 2 - Python Dependencies
+# Airbnb Price Prediction
+
+# Core Data Science
 pandas>=2.0.0
 numpy>=1.24.0
+
+# Machine Learning
 scikit-learn>=1.3.0
 xgboost>=2.0.0
+
+# Visualization (optional, for analysis)
 matplotlib>=3.7.0
 seaborn>=0.12.0
