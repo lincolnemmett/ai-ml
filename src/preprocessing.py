@@ -1,8 +1,8 @@
 """
 WGU D683 Capstone Task 2 - Data Preprocessing Module
-Airbnb Price Prediction for Columbus, Ohio
+Airbnb Price Prediction
 
-STRATEGY: Clean & Simple
+STRATEGY:
 - Base features: bedrooms, bathrooms, accommodates, room_type
 - Top 40 amenities (binary)
 - Target Encoding for neighborhoods (mean price per neighborhood)

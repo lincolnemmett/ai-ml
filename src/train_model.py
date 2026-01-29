@@ -1,8 +1,8 @@
 """
 WGU D683 Capstone Task 2 - Model Training Module
-Airbnb Price Prediction for Columbus, Ohio
+Airbnb Price Prediction
 
-Clean & Simple training pipeline with XGBoost.
+Training pipeline with XGBoost.
 """
 
 import pandas as pd
