@@ -1,0 +1,6 @@
+* 8d9d38b 2026-01-28 | Add README (Rubric C1/C2) and finalize requirements.txt (HEAD -> main, origin/main, origin/HEAD) [Lincoln Emmett]
+* b8eb22a 2026-01-28 | Finalize Model Training: Achieved R2=0.76 using Target Encoding and Hyperparameter Tuning. Validated against Rubric B4. [Lincoln Emmett]
+* 79589fb 2026-01-28 | Model training Run 1: R2=0.74, RMSE=0. Validated detailed dataset features. [Lincoln Emmett]
+* 1459c33 2026-01-28 | Complete Rubric B1: Implement data preprocessing, amenities parsing, and cleaning [Lincoln Emmett]
+* b77f92a 2026-01-28 | Initialize project structure and import detailed listings dataset [Lincoln Emmett]
+* 03f9509 2024-05-09 | readme [Emilio Miller]
